@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# 前端构建产物（由 npm run build 生成）
+static/
+
+# 数据库文件
+*.db
